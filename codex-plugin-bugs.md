@@ -1,11 +1,11 @@
 ---
 name: codex-plugin-bugs
-description: "`/codex:review` refused or \"no actionable defects\"/\"no regressions\" after a skim: use adversarial-review --base with a focus file as its own argv (template leaves `$(cat …)` unquoted); companion and `/codex:cancel` need sandbox off (`mkdir …/jobs` ENOENT, EROFS, `error building bubblewrap command`); `--model` needs a full slug from `~/.codex/models_cache.json` (short `astra`/`sol` fail \"not supported when using Codex with a ChatGPT account\"), no `--effort`; \"codex-code-mode-host is missing\""
+description: "`/codex:review` refused or \"no actionable defects\"/\"no regressions\" after a skim: use adversarial-review --base with a focus file as its own argv (template leaves `$(cat …)` unquoted); companion and `/codex:cancel` need sandbox off (`mkdir …/jobs` ENOENT, EROFS, `error building bubblewrap command`); `--model` needs a full slug from `~/.codex/models_cache.json` (short `astra`/`sol` fail \"not supported when using Codex with a ChatGPT account\"; listed `gpt-6.2-astra` fails too, `model_not_in_accessible_catalog`: use `gpt-6-astra`), no `--effort`; \"codex-code-mode-host is missing\""
 metadata:
   node_type: memory
   type: reference
   originSessionId: 82e309ea-799a-45ff-9c2d-026fd7e696cd
-  modified: 2026-10-27T22:08:03.597Z
+  modified: 2026-12-01T10:24:16.964Z
 ---
 
 `openai-codex` plugin (companion `codex-companion.mjs`, plugin 1.0.6):
@@ -33,7 +33,11 @@ metadata:
   `jq -r '.models[] | .slug // .id' ~/.codex/models_cache.json`; the default
   is the `model =` line in `~/.codex/config.toml`. When a short name matches
   several IDs (`gpt-6.1-sol`, `gpt-6-sol`, `gpt-5.6-sol`), pick the newest
-  and say so (seen 2026-10-29). No `--effort`: effort comes from
+  and say so (seen 2026-10-29). Listed is not usable: `gpt-6.2-astra` is in
+  the cache yet refused with the same `not supported … ChatGPT account`
+  message (subreason `model_not_in_accessible_catalog`), so the
+  `edify:release` pick `grep astra | head -n 1` lands on it; my human partner
+  named `gpt-6-astra`, which runs (seen 2026-11-30). No `--effort`: effort comes from
   `~/.codex/config.toml`. `/codex:adversarial-review` is user-invoked only.
 - **Run the companion unsandboxed.** Sandboxed it fails on job state under
   `~/.claude/plugins/data/codex-openai-codex/` (`ENOENT … mkdir …/jobs`,
