@@ -146,6 +146,11 @@ rules that change what the agent does by default.
   when the commits are not release-worthy (docs-only, in-flight work), the
   answer is the next work item. My human partner, offered a push-only next
   step again: "stop pushing push".
+- **An id in a reply carries a label.** A decision, finding, mutant or task id
+  named to my human partner gets a short label beside it at every mention —
+  "D99 (refuse foreign pin)", never a bare "D99". Docs keep their numeric ids.
+  My human partner would have preferred descriptive ids in the scheme itself,
+  and took labels in replies as the less disruptive fix.
 - **Technical claims about LLM mechanism must be grounded.** No casual mechanism
   claims ("the model thinks X because Y") without checking against actual
   transformer/training/API behaviour; cost math specific and checkable — input vs
