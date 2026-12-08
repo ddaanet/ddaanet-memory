@@ -35,7 +35,7 @@ of anything committed to a public one.
 | prohibitions | prohibitions | hooks | yes |
 | candidature | candidature | skill candidature; hooks | yes |
 | claude-plugin-dev | — | the vendored `plugin-dev/` toolkit (gates, run-bats, release) | yes |
-| claude-plugins | — | the `ddaanet` marketplace | no |
+| plugins | — | the `ddaanet` marketplace | no |
 | edify | edify | skills dispatch, review, release, token-counting, markdown, ground; agent brainstorm-name; bins edify-count-tokens, edify-markdown | yes |
 | micro-craft | — | design knowledge about the micro editor | yes |
 | pytest-md | — | pytest markdown report plugin | no |
