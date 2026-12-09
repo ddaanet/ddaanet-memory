@@ -23,7 +23,7 @@ of anything committed to a public one.
 | Checkout | Plugin | Ships | inbox/ |
 |---|---|---|---|
 | gitlore | gitlore | skills memory-writing, merge, push, recall, resolve; agent memory-merger; hooks | yes |
-| handoff | autodrive-handoff | skills autoname, handoff, pending, precompact; hooks | yes |
+| handoff | handoff | skills autoname, handoff, pending, precompact; hooks | yes |
 | craft | craft | skills design-doc-writing, directive-writing, plan-contracts, removing-cleanly, test-discipline | yes |
 | plugin-craft | plugin-craft | skills hook-authoring, plugin-creation, session-transcripts, skill-authoring, toolkit-release, verifying-plugin-changes | yes |
 | sandbox-lies | sandbox-lies | skill sandbox-lies; hooks | yes |
