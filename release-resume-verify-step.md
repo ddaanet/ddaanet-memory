@@ -29,4 +29,4 @@ you skipped this step entirely."
 
 **How to apply:** at `edify:release` step 1, whenever a frame names a step past
 2. Interim home: when `edify:release` step 1 carries this check, delete this
-file. Related: [[release-review-slicing]].
+file.
