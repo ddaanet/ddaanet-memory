@@ -38,7 +38,10 @@ handoff `plans/reports/2026-12-01-codex-platform-findings.md`.
   bare `gitlore-*` helpers do not resolve.
 - **Driving**: no in-process mod. The app-server (`thread/compact/start`,
   `thread/name/set`, `thread/queue/add`, CLI `codex queue`) worked over
-  `app-server --stdio`; whether a running TUI reflects it is unprobed.
+  `app-server --stdio`. A running TUI on the shared daemon reflects them
+  (live, 0.163.0): a Stop hook's `codex queue --thread <session_id>` runs as
+  the next turn, and a second client's rename or compact through `codex
+  app-server proxy` (WebSocket framing) shows.
   `/clear` cannot be driven from outside.
 - **Context**: AGENTS.md spliced verbatim, no `@` import, skipped in an
   untrusted project; CLAUDE.md not read.
