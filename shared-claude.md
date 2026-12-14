@@ -75,10 +75,10 @@ rules that change what the agent does by default.
   it lands, its high and medium findings fixed in a commit of their own and its
   lows declined; doc drift is fixed without a re-review. Load `edify:review`
   before triaging findings. A release is `edify:release`; in claude-plugin-dev
-  and in a plugin whose toolkit is 0.16.0 or later
-  (`jq -r .version plugin-dev/.claude-plugin/plugin.json`; up to 0.20,
-  `plugin-dev/VERSION`) everything runs on `dev` and the release moves `main`.
-  Never ask whether to move `main`.
+  and in a plugin whose `plugin-dev` version is 0.16.0 or later
+  (`jq -r .version plugin-dev/.claude-plugin/plugin.json`; `plugin-dev/VERSION`
+  before 0.21.0) everything runs on `dev` and the release moves `main`. Never
+  ask whether to move `main`.
 - **Never `--no-verify`.** Let every hook run and surface a block instead of
   bypassing it; the parent repo's pre-push hook is what publishes memory with
   the push, so skipping it strands the memory commits the push records.
