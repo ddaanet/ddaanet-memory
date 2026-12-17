@@ -13,6 +13,7 @@ Portable facts that hold across every ddaanet project — tool and Claude Code
 behaviour, design and review lessons, commit conventions. Project-specific
 facts stay in the project's own memory store.
 
+- [an inbox request names its follow-ups](inbox-request-names-follow-ups.md) — posting any request (brief, release, fix) to another repo's `inbox/` when more work depends on it landing: the request carries the follow-up, inline to about 400 characters and else as a cited plan; the follow-up's own request is written only once the first is delivered
 - [fix execution capped at Sonnet](fix-execution-sonnet-cap.md) — choosing `model` for a dispatched agent in a review/fix cascade: reviewers inherit Opus, a well-specified fix runs on Sonnet at most
 - [Vibe background gate stalls stopped](vibe-bg-process-stops.md) — a gate raised through the Vibe session's background-process tooling that spawns its own job-control groups hangs with workers in state `T`/`do_signal_stop` and `SIGCONT` never sticks: relaunch `setsid bash -c '… </dev/null'` detached and poll the log
 - [sandbox effects](sandbox-effects.md) — `There is no active session!` from `zellij run` under the Bash tool, or `/revdiff:revdiff` / `launch-revdiff.sh` exiting 1 with no output inside zellij (`ZELLIJ` set): the sandbox hides zellij's socket
