@@ -1,17 +1,17 @@
 ---
 name: release-resume-verify-step
-description: "a frame saying \"resume `/edify:release` at step N\" is a status claim: before skipping steps 2–5, check in `git log main..dev` that the simplify commit and the release-review fix rounds come after the last content commit, else restart at step 2"
+description: "a frame saying \"resume `/drill:release` at step N\": before skipping simplify and the release reviews, check `git log main..dev` that no content commit follows the simplify commit and the review-fix rounds; otherwise restart at step 2"
 metadata:
   node_type: memory
   type: feedback
   originSessionId: de68b711-62d0-4436-b59a-bcb7cc5bee4e
-  modified: 2026-11-26T11:35:08.602Z
+  modified: 2026-12-18T17:20:31.533Z
 ---
 
-A task frame whose task text opens "resume `/edify:release` at step N"
+A task frame whose task text opens "resume `/drill:release` at step N"
 states where the release stood when it was written; content commits can land
 on `dev` after it, or the frame can conflate per-commit medium reviews
-(`edify:review`) with the release's own steps 2–5 (simplify, the Fable high and
+(`drill:review`) with the release's own steps 2–5 (simplify, the Fable high and
 Codex astra reviews over `main...dev`, triage, the medium loop). Skipping to
 step 6 on the frame's word alone ships a delta no release review covered.
 
@@ -27,6 +27,6 @@ had only per-commit medium reviews; my human partner caught the skip at
 preflight: "release should mention simplify and code reviews, you behave as if
 you skipped this step entirely."
 
-**How to apply:** at `edify:release` step 1, whenever a frame names a step past
-2. Interim home: when `edify:release` step 1 carries this check, delete this
+**How to apply:** at `drill:release` step 1, whenever a frame names a step past
+2. Interim home: when `drill:release` step 1 carries this check, delete this
 file.

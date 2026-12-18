@@ -67,14 +67,14 @@ rules that change what the agent does by default.
   worktrees — unprompted, even when a workflow skill says to start feature
   work on a fresh one. Work on whatever is checked out. Merging onto a base they named is
   executing their instruction, not originating a switch, and the release
-  sequence in `edify:release` is standing consent to the switches it names.
+  sequence in `drill:release` is standing consent to the switches it names.
   A plan my human partner approved that names a separate branch is the prompt
   to create it.
 - **Each content commit is reviewed as it lands.** Every commit that generates,
   modifies or deletes content gets a delegated `/code-review medium` right after
   it lands, its high and medium findings fixed in a commit of their own and its
-  lows declined; doc drift is fixed without a re-review. Load `edify:review`
-  before triaging findings. A release is `edify:release`; in claude-plugin-dev
+  lows declined; doc drift is fixed without a re-review. Load `drill:review`
+  before triaging findings. A release is `drill:release`; in claude-plugin-dev
   and in a plugin whose `plugin-dev` version is 0.16.0 or later
   (`jq -r .version plugin-dev/.claude-plugin/plugin.json`; `plugin-dev/VERSION`
   before 0.21.0) everything runs on `dev` and the release moves `main`. Never
@@ -123,9 +123,9 @@ rules that change what the agent does by default.
   placeholder. When the block exists to preserve something, state the check
   that proves it worked — a mid-block failure is silent when the commands
   either side succeed.
-- **Dispatch through `edify:dispatch`.** An edit that touches three or more
+- **Dispatch through `drill:dispatch`.** An edit that touches three or more
   files, or a sweep of any size, is dispatched rather than done on the main
-  thread. Load `edify:dispatch` before any Agent call. Leave the Agent tool's
+  thread. Load `drill:dispatch` before any Agent call. Leave the Agent tool's
   `name` unset.
 - **"Turn" means a user turn** — one user message and everything that follows
   it until the next user message — not an API round-trip and not a tool call;
