@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: a3b9c059-11d4-4698-9989-5d4321de1d38
-  modified: 2026-11-27T10:46:24.966Z
+  modified: 2026-12-18T17:20:33.832Z
 ---
 
 An agent that executes a well-specified fix (the fix is named in the brief:
@@ -24,4 +24,4 @@ finding; execution of a spelled-out fix does not need it.
 **How to apply:** at dispatch, decide by the task's openness, not by the
 previous dispatch's tier: reviewer → leave model unset; fix with the change
 spelled out → `model: "sonnet"` (Haiku when fully mechanical); a fix whose
-approach is still open → escalate per edify:dispatch's refactoring row.
+approach is still open → escalate per drill:dispatch's refactoring row.

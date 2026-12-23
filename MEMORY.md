@@ -4,7 +4,7 @@ description: Cross-project facts shared by all ddaanet repositories
 metadata: 
   node_type: memory
   originSessionId: 559f871e-4271-4a30-a460-4ed106886f7e
-  modified: 2026-11-24T10:42:24.481Z
+  modified: 2026-12-18T17:20:37.815Z
 ---
 
 # ddaanet tier index
@@ -38,7 +38,7 @@ facts stay in the project's own memory store.
 - [reflow joins field lines](reflow-joins-field-lines.md) — a bullet with one field per continuation line (`Requirements:`, `Model:`, `Change:`) is one paragraph to markdown, so `just format-docs`/rumdl MD013 re-fills it into prose; write a field list as a nested list
 - [security review flags red-check mutations](security-review-flags-red-check-mutations.md) — `Background security review found: guard-bypass`/`fail-open` on an uncommitted guard line is usually a delegate's red-check mutation: mark mutations `MUTATION`, gate commits on the grep; a finding on committed or unmarked code is real until probed
 - [bash 3.2 on Linux](bash32-macos-traps.md) — building Mac's bash 3.2.57 on Debian and running bats under it; the 3.2/macOS traps are in shell-gotchas' shell-versions and portability references
-- [release resume verify step](release-resume-verify-step.md) — a frame saying "resume `/edify:release` at step N": before skipping simplify and the release reviews, check `git log main..dev` that no content commit follows the simplify commit and the review-fix rounds; otherwise restart at step 2
+- [release resume verify step](release-resume-verify-step.md) — a frame saying "resume `/drill:release` at step N": before skipping simplify and the release reviews, check `git log main..dev` that no content commit follows the simplify commit and the review-fix rounds; otherwise restart at step 2
 - [atomic commits](feedback-atomic-commits.md) — atomic commits per topic, never commit plans/ without being asked, a same-topic follow-up amends but a review-finding fix is its own commit, TASK.md, TODO.md, a pointer bump or settings noise amend into the previous commit when they belong to it by topic and it is unpushed, else ride the next commit they belong to
 - [claude-plugin-dev toolkit](claude-plugin-dev.md) — installing or updating the claude-plugin-dev toolkit vendored into `plugin-dev/` at a `dist-vX.Y.Z` tag: `plugin-dev/README.md` is the manual; ``Recipe `release` has unknown dependency `prerelease` `` from `just` means the justfile lacks the `prerelease` recipe it documents
 - [gitlore stale hook shim](gitlore-stale-hook-shim.md) — `git push` prints `gitlore skipped: hooks dir is stale` and exits 0 with no memory published, or fails with `.git/gitlore-pre-push: exec: …/scripts/git-hooks/pre-push: not found`: run `(cd /abs/path/to/repo && claude -p ping)` unsandboxed, then push again

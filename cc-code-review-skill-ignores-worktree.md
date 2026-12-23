@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: reference
   originSessionId: 69962a8e-ad4b-459a-9fef-75e44b55be27
-  modified: 2026-11-19T11:04:00.964Z
+  modified: 2026-12-18T17:20:32.667Z
 ---
 
 The `code-review` skill, invoked by a subagent through the Skill tool with a
@@ -21,7 +21,7 @@ branch (the commit-msg hook wants a conventional prefix), the reviewer runs
 `code-review medium <sha>` on that commit, and the main thread applies the
 worktree's diff to `dev` after the gate; the worktree branch is never merged.
 A hand review of `git -C <worktree> diff` is a fallback, not the loop's
-review. Candidate for `edify:review`, which owns the per-commit loop.
+review. Candidate for `drill:review`, which owns the per-commit loop.
 Related: [[cc-subagent-worktree-base]].
 
 Seen on CC 2.1.328.

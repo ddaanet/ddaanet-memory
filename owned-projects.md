@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: reference
   originSessionId: c7552bfd-42e8-494d-9267-e79406b2fbd0
-  modified: 2026-11-17T22:58:22.000Z
+  modified: 2026-12-18T17:20:34.949Z
 ---
 
 Projects my human partner owns, by checkout under `~/code/`. A fact that one of
@@ -36,7 +36,7 @@ of anything committed to a public one.
 | candidature | candidature | skill candidature; hooks | yes |
 | claude-plugin-dev | — | the vendored `plugin-dev/` toolkit (gates, run-bats, release) | yes |
 | plugins | — | the `ddaanet` marketplace | no |
-| edify | edify | skills dispatch, review, release, token-counting, markdown, ground; agent brainstorm-name; bins edify-count-tokens, edify-markdown | yes |
+| drill | drill | skills dispatch, review, release, token-counting, markdown, ground; agent brainstorm-name; bins drill-count-tokens, drill-markdown | yes |
 | micro-craft | — | design knowledge about the micro editor | yes |
 | pytest-md | — | pytest markdown report plugin | no |
 | micro-contrib | — | private | no |
