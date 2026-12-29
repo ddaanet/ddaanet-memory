@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: reference
   originSessionId: c7552bfd-42e8-494d-9267-e79406b2fbd0
-  modified: 2026-12-18T17:20:34.949Z
+  modified: 2026-12-29T13:52:58.655Z
 ---
 
 Projects my human partner owns, by checkout under `~/code/`. A fact that one of
@@ -34,6 +34,7 @@ of anything committed to a public one.
 | cwd-safety | cwd-safety | hooks | yes |
 | prohibitions | prohibitions | hooks | yes |
 | candidature | candidature | skill candidature; hooks | yes |
+| devddaanet | — | laptop–server sync (`just sync`: code repos, their memory submodules and tiers, `~/.claude`); Ansible provisioning of its hosts, including `dev` (the Claude Code server) and `ddaanet` (the ddaa.net web server) | yes |
 | claude-plugin-dev | — | the vendored `plugin-dev/` toolkit (gates, run-bats, release) | yes |
 | plugins | — | the `ddaanet` marketplace | no |
 | drill | drill | skills dispatch, review, release, token-counting, markdown, ground; agent brainstorm-name; bins drill-count-tokens, drill-markdown | yes |
