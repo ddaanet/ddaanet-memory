@@ -1,6 +1,6 @@
 ---
 name: codex-plugin-bugs
-description: "`/codex:review` refused or \"no actionable defects\"/\"no regressions\" after a skim: use adversarial-review --base with a focus file as its own argv (template leaves `$(cat …)` unquoted); companion and `/codex:cancel` need sandbox off (`mkdir …/jobs` ENOENT, EROFS, `error building bubblewrap command`); `--model` needs a full slug listed in `~/.codex/models_cache.json` (short `astra`/`sol`, or an unlisted `gpt-6-astra`, fail \"not supported when using Codex with a ChatGPT account\"), no `--effort`; \"codex-code-mode-host is missing\""
+description: "`/codex:review` refused or \"no actionable defects\"/\"no regressions\" after a skim: use adversarial-review --base with a focus file as its own argv (template leaves `$(cat …)` unquoted); companion and `/codex:cancel` need sandbox off (`mkdir …/jobs` ENOENT, EROFS, `error building bubblewrap command`); `--model` needs a full slug listed in `~/.codex/models_cache.json` (short `astra`/`sol`, or an unlisted `gpt-6-astra`, fail \"not supported when using Codex with a ChatGPT account\"; a listed one can be refused too, `model_not_in_accessible_catalog`), no `--effort`; \"codex-code-mode-host is missing\""
 metadata:
   node_type: memory
   type: reference
@@ -36,10 +36,11 @@ metadata:
   and say so (seen 2026-10-29). A full slug absent from the cache fails the
   same way, even the `config.toml` default: on 2026-12-17 `gpt-6-astra` and
   `gpt-6.2-sol` were refused and `gpt-6-luna`, listed, ran. Read the cache
-  before choosing. Being listed is necessary, not sufficient: a listed slug
-  refused with `model_not_in_accessible_catalog` while the TUI runs it is a
-  stale companion broker, see [[codex-companion-stale-broker]]. No
-  `--effort`: effort comes from
+  before choosing. Being listed is necessary, not sufficient: on 2026-11-30
+  `gpt-6.2-astra` was in the cache yet refused (subreason
+  `model_not_in_accessible_catalog`) while `gpt-6-astra` ran. A listed slug
+  refused that way while the TUI runs it is a stale companion broker, see
+  [[codex-companion-stale-broker]]. No `--effort`: effort comes from
   `~/.codex/config.toml`. `/codex:adversarial-review` is user-invoked only.
 - **Run the companion unsandboxed.** Sandboxed it fails on job state under
   `~/.claude/plugins/data/codex-openai-codex/` (`ENOENT … mkdir …/jobs`,
